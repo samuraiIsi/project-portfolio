@@ -14,9 +14,11 @@ Bridging business analysis, product thinking, data-driven decision-making and te
 
 An interactive natural language processing project combining exploratory text analysis, frequency-based prediction models and two Shiny applications. It demonstrates the evolution from a single-word predictor to a configurable application offering up to three ranked suggestions.
 
+<img src="projects/prediction-algorithm/assets/prediction-v2.png" alt="Top Three Next Word Predictor showing three ranked suggestions for ‘the stock market closed’: higher, the and a." width="420">
+
 **Technologies and methods** · R, Shiny, NLP, Predictive Modelling, R Markdown, Git
 
-**[View Project](projects/prediction-algorithm/README.md)** · [Source repository](https://github.com/samuraiIsi/prediction-algorithm) · [Top Three Predictor](https://img-mgt.shinyapps.io/prediction-algorithm-top-three/) · [Project presentation](https://rpubs.com/Isi/prediction-top-three)
+**[View Project](projects/prediction-algorithm/README.md)** · [Source Repository](https://github.com/samuraiIsi/prediction-algorithm) · [Shiny App — Version 2](https://img-mgt.shinyapps.io/prediction-algorithm-top-three/) · [RPubs Presentation — Version 2](https://rpubs.com/Isi/prediction-top-three)
 
 ---
 
