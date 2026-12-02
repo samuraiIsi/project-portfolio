@@ -1,92 +1,29 @@
-[Back to Project Portfolio](../README.md)
-
-<!-- When copying to projects/<project-slug>/README.md, update both navigation links to ../../README.md. -->
+[Back to Project Portfolio](../../README.md)
 
 # [Project title]
 
 **[Project subtitle]**
 
-[Project classification · Domain · Key technologies]
+[Describe what the project does and the outcome or deliverable readers can explore.]
 
-## Executive Summary
+## Purpose
 
-[Summarise the problem, approach and main deliverables.]
+[Explain the problem, who it affects and why the project is useful.]
 
-## Quick Access
+## Project Preview (optional)
 
-<!-- Include when readers benefit from direct access to key resources. -->
+```markdown
+![Describe what the screenshot shows and what readers should notice]({{screenshot_path}})
+```
 
-[Add up to four descriptive links to key resources.]
+[Caption explaining what the screenshot demonstrates.]
 
-## Project Evolution
+## Technologies and Methods
 
-<!-- Include when there are documented stages or versions. -->
-
-[Explain the stages and compare material changes.]
-
-## Project Metadata
-
-| Project metadata | Details |
-|---|---|
-| Project type | [Type] |
-| Primary knowledge domain | [Primary domain] |
-| Secondary knowledge domain | [Secondary domain] |
-| Context | [Project setting] |
-| Technologies | [Tools and technologies] |
-| Project evolution | [Versions or stages, if applicable] |
-
-## Context & Problem Statement
-
-[Explain the need, audience and project scope.]
-
-## Project Objectives
-
-- [Objective]
-
-## Solution Overview
-
-[Describe the main solution components and how they fit together.]
-
-## My Role & Contributions
-
-[Describe confirmed contributions and indicate any attribution that remains pending.]
-
-## Key Capabilities
-
-<!-- Include when the project has distinct capabilities to present. -->
-
-- [Capability]
-
-## Methodology & Implementation
-
-[Explain the methods, inputs and implementation decisions relevant to understanding the work.]
+[List the relevant tools and methods.]
 
 ## Project Resources
 
-| Resource | Purpose |
-|---|---|
-| [Resource link] | [What readers can find there] |
-
-## Results & Findings
-
-[Describe documented outcomes and findings.]
-
-## Skills Demonstrated
-
-| Skill | Evidence |
-|---|---|
-| [Skill] | [Supporting deliverable or activity] |
-
-## Limitations & Future Improvements
-
-[Describe relevant limitations and possible improvements.]
-
-## Related Projects
-
-<!-- Optional. Keep only links to existing pages or resources. -->
-
-[Add descriptive links to related projects.]
-
----
-
-[Back to Project Portfolio](../README.md)
+- [Source repository](<repository-url>)
+- [Interactive application or demonstration](<application-url>) (optional)
+- [Presentation, report or other deliverable](<deliverable-url>) (optional)

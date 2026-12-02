@@ -1,50 +1,14 @@
-[Back to Project Portfolio](../README.md)
-
-<!-- When copying to projects/<project-slug>/README.md, update both navigation links to ../../README.md. -->
+[Back to Project Portfolio](../../README.md)
 
 # [Project title]
 
-## Project Overview
+[Summarise the project’s purpose and main deliverable.]
 
-[Summarise the problem and primary deliverable.]
+**Contribution** · [Describe the owner’s confirmed role or contribution, where known.]
+
+**Technologies** · [List the relevant tools and methods.]
 
 ## Project Resources
 
-| Resource | Purpose |
-|---|---|
-| [Resource link] | [What readers can find there] |
-
-## Project Metadata
-
-| Project metadata | Details |
-|---|---|
-| Project type | [Type] |
-| Knowledge domain | [Domain] |
-| Context | [Project setting] |
-| Technologies | [Tools and technologies] |
-
-## Objectives
-
-- [Objective]
-
-## Methodology
-
-[Describe the inputs, methods and implementation in brief.]
-
-## My Contribution
-
-[Describe confirmed contributions and indicate any attribution that remains pending.]
-
-## Skills Demonstrated
-
-| Skill | Evidence |
-|---|---|
-| [Skill] | [Supporting deliverable or activity] |
-
-## Results & Limitations
-
-[Summarise documented outcomes and any limitations that affect their interpretation.]
-
----
-
-[Back to Project Portfolio](../README.md)
+- [Source repository](<repository-url>)
+- [Report or other deliverable](<deliverable-url>) (optional)

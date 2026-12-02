@@ -14,13 +14,41 @@ The project progressed from a single-word prediction prototype to a configurable
 
 ## Quick Access
 
-[Interactive Application — V2](https://img-mgt.shinyapps.io/prediction-algorithm-top-three/) · [Source Code](https://github.com/samuraiIsi/prediction-algorithm) · [Project Presentation](https://rpubs.com/Isi/prediction-top-three) · [Milestone Report](https://rpubs.com/Isi/milestone-report)
+[Shiny App — Version 2](https://img-mgt.shinyapps.io/prediction-algorithm-top-three/) · [Source Code](https://github.com/samuraiIsi/prediction-algorithm) · [RPubs Presentation — Version 2](https://rpubs.com/Isi/prediction-top-three) · [Milestone Report](https://rpubs.com/Isi/milestone-report)
 
 ## Project Evolution
 
-1. **Research & Exploratory Analysis** — Examined the SwiftKey text sources and documented word and sequence frequencies.
-2. **Version 1 — Single Word Predictor** — Turned n-gram backoff into an interactive next-word suggestion.
-3. **Version 2 — Configurable Top Three Predictor** — Added configurable ranked results and integrated guidance.
+### Stage 1 — Research & Exploratory Analysis
+
+Examined the SwiftKey text sources and documented word and sequence frequencies.
+
+![SwiftKey Text Prediction milestone report by Isi, dated 30 April 2026, showing the table of contents.](assets/milestone-report.png)
+
+*The milestone report outlines the corpus analysis and modelling plan.*
+
+[Milestone Report](https://rpubs.com/Isi/milestone-report) · [Research Repository](https://github.com/samuraiIsi/milestone-report)
+
+### Version 1 — Single Word Predictor
+
+Turned n-gram backoff into an interactive next-word suggestion.
+
+![Single Word Predictor suggesting ‘higher’ for ‘the stock market closed’, using the trigram context ‘market closed’.](assets/prediction-v1.png)
+
+*Version 1 displays one suggestion and its relative frequency estimate.*
+
+[Shiny App — Version 1](https://img-mgt.shinyapps.io/prediction-algorithm/) · [RPubs Presentation — Version 1](https://rpubs.com/Isi/prediction-algorithm)
+
+### Version 2 — Configurable Top Three Predictor
+
+Added configurable ranked results and integrated guidance.
+
+![Top Three Next Word Predictor ranking ‘higher’, ‘the’ and ‘a’ for ‘the stock market closed’, with three suggestions selected.](assets/prediction-v2.png)
+
+*Version 2 displays ranked suggestions with scores normalised across the displayed candidates.*
+
+[Shiny App — Version 2](https://img-mgt.shinyapps.io/prediction-algorithm-top-three/) · [RPubs Presentation — Version 2](https://rpubs.com/Isi/prediction-top-three)
+
+Version 1 displays a relative frequency estimate. Version 2 displays weighted backoff scores normalised across the suggestions shown. These percentages do not express calibrated probabilities, guarantee a prediction or measure model accuracy.
 
 | Feature | V1 | V2 |
 |---|---|---|
@@ -66,12 +94,18 @@ A partial phrase can have several plausible continuations. The challenge is to u
 
 ## My Role & Contributions
 
-Individual contribution attribution is pending final confirmation. The documented project work includes:
+I developed this project independently, taking ownership of the end-to-end process from exploratory data analysis and predictive modelling to interactive application development, deployment and documentation.
 
-- Preparing English-language text and conducting exploratory analysis.
-- Developing frequency-based language models and interactive Shiny prototypes.
-- Extending single-word output to a configurable set of ranked suggestions.
-- Producing analytical reports and product presentations.
+My contributions included:
+
+- **Research & Data Analysis:** Conducted exploratory analysis of the SwiftKey corpus, including data preparation, cleaning, transformation and linguistic pattern analysis.
+- **Predictive Modelling:** Designed and implemented frequency-based next-word prediction algorithms using unigram, bigram and trigram models.
+- **Application Development:** Developed two interactive Shiny applications, evolving the original single-word predictor into a configurable solution offering up to three ranked suggestions.
+- **Product Evolution & User Experience:** Enhanced the application through configurable outputs, improved results presentation, candidate ranking and integrated user guidance.
+- **Technical Communication:** Produced the analytical Milestone Report and supporting RPubs presentations to explain the methodology, implementation and functionality.
+- **Deployment & Version Management:** Deployed the applications through shinyapps.io and managed source code and project evolution using Git and GitHub.
+
+The project was completed individually, with varying levels of AI-assisted support across its development stages.
 
 ## Key Capabilities
 
@@ -94,21 +128,14 @@ The single-word predictor uses sequential n-gram backoff. It first looks for a t
 
 The configurable predictor uses weighted candidate selection, removes duplicate suggestions, ranks the candidates and normalises the scores of the selected suggestions.
 
-Both prototypes use a compact example corpus embedded in their source code. The complete SwiftKey corpus provides the source material for the exploratory research. The displayed percentages are relative frequency estimates in Version 1 and normalised candidate scores in Version 2. Neither score is calibrated as a probability of the actual next word.
+Both prototypes use a compact example corpus embedded in their source code. The complete SwiftKey corpus provides the source material for the exploratory research.
 
 ## Project Resources
 
-| Reference | Resource |
-|---|---|
-| P001-R01 | [Prediction Algorithm Repository](https://github.com/samuraiIsi/prediction-algorithm) |
-| P001-R02 | [Single Word Predictor](https://img-mgt.shinyapps.io/prediction-algorithm/) |
-| P001-R03 | [Next Word Predictor Presentation](https://rpubs.com/Isi/prediction-algorithm) |
-| P001-R04 | [Configurable Top Three Predictor](https://img-mgt.shinyapps.io/prediction-algorithm-top-three/) |
-| P001-R05 | [Top Three Next Word Predictor Presentation](https://rpubs.com/Isi/prediction-top-three) |
-| P001-R06 | [SwiftKey Milestone Report](https://rpubs.com/Isi/milestone-report) |
-| P001-R07 | [Milestone Report Repository](https://github.com/samuraiIsi/milestone-report) |
-
-The project owner manually confirmed access to all five Shiny and RPubs resources on 2 December 2026.
+- [Prediction Algorithm Source Repository](https://github.com/samuraiIsi/prediction-algorithm)
+- [Milestone Report](https://rpubs.com/Isi/milestone-report) · [Research Repository](https://github.com/samuraiIsi/milestone-report)
+- [Shiny App — Version 1](https://img-mgt.shinyapps.io/prediction-algorithm/) · [RPubs Presentation — Version 1](https://rpubs.com/Isi/prediction-algorithm)
+- [Shiny App — Version 2](https://img-mgt.shinyapps.io/prediction-algorithm-top-three/) · [RPubs Presentation — Version 2](https://rpubs.com/Isi/prediction-top-three)
 
 ## Results & Findings
 
