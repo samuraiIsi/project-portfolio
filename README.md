@@ -50,9 +50,9 @@ External access is unconfirmed for the [documented Shiny application](https://im
 
 | Project | Domain | Repository |
 |---|---|---|
-| Machine Learning — Prediction Assignment | Predictive Modelling | [Prediction Assignment source](https://github.com/samuraiIsi/prediction-assignment-writeup) |
-| Interactive Data Visualisation with Plotly | Interactive Data Visualisation | [Plotly project source](https://github.com/samuraiIsi/r-markdown-plotly) |
-| Data Cleaning & Transformation | Data Management & Reproducible Research | [Data Cleaning project source](https://github.com/samuraiIsi/getting-cleaning-data-project) |
+| [Machine Learning — Prediction Assignment](projects/prediction-assignment/README.md) | Predictive Modelling | [Prediction Assignment source](https://github.com/samuraiIsi/prediction-assignment-writeup) |
+| [Interactive Data Visualisation with Plotly](projects/plotly/README.md) | Interactive Data Visualisation | [Plotly project source](https://github.com/samuraiIsi/r-markdown-plotly) |
+| [Data Cleaning & Transformation](projects/data-cleaning/README.md) | Data Management & Reproducible Research | [Data Cleaning project source](https://github.com/samuraiIsi/getting-cleaning-data-project) |
 
 ## Professional Capabilities
 
