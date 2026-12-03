@@ -30,7 +30,7 @@ An analytical project using sample data, structured business indicators and scen
 
 **Technologies and methods** · R, Excel, YAML
 
-[Source repository](https://github.com/samuraiIsi/baseline-scenarios-r)
+**[View Project](projects/import-dependency/README.md)** · [Source Repository](https://github.com/samuraiIsi/baseline-scenarios-r)
 
 ---
 
