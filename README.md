@@ -42,7 +42,7 @@ An interactive data product exploring the relationship between vehicle character
 
 **Technologies and methods** · R, Shiny, R Markdown, Data Visualisation
 
-[Source repository](https://github.com/samuraiIsi/shiny-app-reproducible-pitch)
+**[View Project](projects/vehicle-fuel-economy/README.md)** · [Source Repository](https://github.com/samuraiIsi/shiny-app-reproducible-pitch)
 
 External access is unconfirmed for the [documented Shiny application](https://img-mgt.shinyapps.io/mtcars-mpg-explorer/) and [documented RPubs presentation](https://rpubs.com/Isi/mtcars-mpg-explorer).
 
